@@ -1,13 +1,11 @@
 ViP the deep learning platform for all video-based networks.
 
-#### Why?
+## Why?
 
 It provides an easy to use and efficient pipeline to load data, train models, and evaluate results.
 Additionally it has an ever growing selection of video network architectures for action recognition and video object detection.
 
-## ViP Workflow
 
-![](https://github.com/MichiganCOG/ViP/blob/images/images/main_vip.png)
 
 ## Table of Contents
 
@@ -19,7 +17,9 @@ Additionally it has an ever growing selection of video network architectures for
 * Preprocessing Options
 * [Add a Dataset](https://github.com/MichiganCOG/ViP/wiki/Add-a-New-Dataset)
 
+## ViP Workflow
 
+![](https://github.com/MichiganCOG/ViP/blob/images/images/main_vip.png)
 
 
 ## Citation
