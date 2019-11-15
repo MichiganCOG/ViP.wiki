@@ -15,3 +15,18 @@ Additionally it has an ever growing selection of video network architectures for
 * Preprocessing Options
 * [Add a Dataset](https://github.com/MichiganCOG/ViP/wiki/Add-a-New-Dataset)
 
+
+## Citation
+
+Please cite ViP when releasing any work that used this platform: https://arxiv.org/abs/1910.02793
+
+```
+@article{ganesh2019vip,
+  title={ViP: Video Platform for PyTorch},
+  author={Ganesh, Madan Ravi and Hofesmann, Eric and Louis, Nathan and Corso, Jason},
+  journal={arXiv preprint arXiv:1910.02793},
+  year={2019}
+}
+
+```
+
