@@ -34,5 +34,8 @@ Please cite ViP when releasing any work that used this platform: https://arxiv.o
 ```
 
 ## Acknowledgements
-
+ * C3D - https://github.com/jfzhang95/pytorch-video-recognition/
+ * I3D - https://github.com/piergiaj/pytorch-i3d
+ * SSD - https://github.com/amdegroot/ssd.pytorch
+ * DVSA (+fw, obj) - https://github.com/MichiganCOG/Video-Grounding-from-Text
 
