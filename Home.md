@@ -9,7 +9,9 @@ Additionally it has an ever growing selection of video network architectures for
 
 
 * Common Use Cases
-  * Test existing models on a dataset
-  * Train existing models on a dataset
-  * Implement new model
+  * [Test existing models on a dataset](https://github.com/MichiganCOG/ViP/wiki/Testing)
+  * [Train existing models on a dataset](https://github.com/MichiganCOG/ViP/wiki/Training)
+  * [Add a model](https://github.com/MichiganCOG/ViP/wiki/Add-a-Model)
+* Preprocessing Options
+* [Add a Dataset](https://github.com/MichiganCOG/ViP/wiki/Add-a-New-Dataset)
 
