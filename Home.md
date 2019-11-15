@@ -17,7 +17,7 @@ Additionally it has an ever growing selection of video network architectures for
 
 
 
-
+![](https://github.com/MichiganCOG/ViP/blob/images/images/main_vip.png)
 
 ## Citation
 
