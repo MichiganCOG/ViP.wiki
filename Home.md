@@ -14,7 +14,7 @@ Additionally it has an ever growing selection of video network architectures for
   * [Test existing models on a dataset](https://github.com/MichiganCOG/ViP/wiki/Testing)
   * [Train existing models on a dataset](https://github.com/MichiganCOG/ViP/wiki/Training)
   * [Add a model](https://github.com/MichiganCOG/ViP/wiki/Add-a-Model)
-* Preprocessing Options
+* [Preprocessing Options](https://github.com/MichiganCOG/ViP/wiki/Preprocessing-Options)
 * [Add a Dataset](https://github.com/MichiganCOG/ViP/wiki/Add-a-New-Dataset)
 
 ## ViP Workflow
